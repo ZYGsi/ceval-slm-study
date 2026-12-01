@@ -1,0 +1,43 @@
+{
+  "dataset": "data\\pilot.jsonl",
+  "data_sha256": "9e87ffdf0141f972fc7eb7eee462c77381600fb8dcd929b0c86b519b88e3273d",
+  "examples": "data\\examples.jsonl",
+  "examples_sha256": "912d3fb7b82fa25f01bfbaa2d0fd0d00ac17670c8c538a0e0f15b8aad1ba81f6",
+  "manifest": "data\\manifest.json",
+  "manifest_sha256": "25debba8c4ecfa5bacafaa5d84e00014fb97c79afca813ea39b481fb7cf18687",
+  "model": "Qwen/Qwen3.5-2B",
+  "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "model_file": "model.safetensors-00001-of-00001.safetensors",
+  "weights_sha256": "aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1",
+  "model_config_sha256": "ed1c1723241f23f7f4e23430759cbd7dcfb4103cbdfe052bfe7626b57c2615b4",
+  "chat_template_sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "git_commit": "2f36674c90ad1cd0b4c57e64a8a3d6068f21af40",
+  "runner_sha256": "fcff2378a702a0efd827abb7f1710ec8b3678993fdee4d69d9a0d80b2e2463eb",
+  "methods_sha256": "ba6fc097b0d0ff868408fa3e1a0076faa5f1dcfece6b2b7370e3f5bb4b6e3892",
+  "batch_size": 16,
+  "max_new_tokens": 96,
+  "seed": 20261122,
+  "non_thinking": true,
+  "precision": "BF16",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 0
+  },
+  "methods": [
+    "B0",
+    "M1",
+    "C1",
+    "M2",
+    "C2",
+    "M3",
+    "C3",
+    "M4",
+    "C4"
+  ],
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.22",
+  "candidate_from": null,
+  "candidate_from_sha256": null
+}

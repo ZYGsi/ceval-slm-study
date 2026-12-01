@@ -1,0 +1,13 @@
+# C-Eval 小语言模型评测与机制研究依赖清单
+# 安装建议：
+#   1) 有 NVIDIA 显卡（CUDA 12.x）：先按 PyTorch 官网命令安装对应 CUDA 版本的 torch 2.9.1
+#   2) 无独显（CPU / Apple Silicon）：直接 pip install -r requirements.txt 即可，也可在仅做日志重算核验时只保留标准库（check_module_a_m1_m2.py / check_module_b_m3_m4.py 零外部依赖）
+
+torch==2.9.1
+transformers==5.20.2
+accelerate==1.15.0
+safetensors==0.8.0
+tokenizers==0.23.3
+huggingface_hub==2.4.0
+numpy==2.2.6
+pyarrow==25.0.1

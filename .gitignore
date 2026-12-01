@@ -1,0 +1,24 @@
+# Python / Conda environment files
+.conda/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large local archives, weights, and temporary lab scratch directories
+*.zip
+*.docx
+*.safetensors
+*.bin
+*.pt
+*.pth
+models/
+experiment-history.bundle
+对话记录.txt
+my_lab/
+_github_split_packages/
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

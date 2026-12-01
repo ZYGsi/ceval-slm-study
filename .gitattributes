@@ -1,0 +1,6 @@
+* text=auto
+*.py text eol=lf
+scripts/ceval_methods.py -text
+scripts/run_ceval.py -text
+data/** -text
+results/** -text
