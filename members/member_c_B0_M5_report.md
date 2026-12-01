@@ -4,8 +4,8 @@
 - **认领内容**：本地推理基线 `B0` 搭建、跨平台复现工具整理，以及 **Goodfire 风格 `M5-Ember` 机械可解释性拓展**（8,192 维稀疏自编码器 `TopKSAE` + 24 层混合架构因果电路归因 + 零 Token 注意力头切除与残差转向 + `M5-Ember` 内部冲突聚焦快慢路由）
 - **核心代码与科研图/表产出**：
   - 公共基线与复现：[run_ceval.py](../scripts/run_ceval.py)、[reproduce_portable.py](../scripts/reproduce_portable.py)
-  - 可解释性核心引擎：[ember_core.py](../interp_m5/ember_core.py)、[train_sae_and_circuits.py](../interp_m5/train_sae_and_circuits.py)、[run_m5_ember_eval.py](../interp_m5/run_m5_ember_eval.py)
-  - 逐 Token 因果重放与科研出图：[prepare_token_replay.py](../interp_m5/prepare_token_replay.py)、[plot_goodfire_figures.py](../interp_m5/plot_goodfire_figures.py)
+  - 可解释性核心引擎：[ember_core.py](../interp_m5/ember_core.py)、[train_sae_and_circuits.py](../interp_m5/train_sae_and_circuits.py)、[run_m5_ember_eval.py](../interp_m5/run_m5_ember_eval.py)、[run_sae_feature_ablation.py](../interp_m5/run_sae_feature_ablation.py)
+  - 逐 Token 因果重放与科研出图：[prepare_token_replay.py](../interp_m5/prepare_token_replay.py)、[plot_goodfire_figures.py](../interp_m5/plot_goodfire_figures.py)、[plot_sae_ablation_figure.py](../interp_m5/plot_sae_ablation_figure.py)
   - 高清科研组图与 Booktabs 三线表（300 DPI PNG + 矢量 SVG/PDF）：[interp_m5/figures/](../interp_m5/figures/)
 
 ---
@@ -23,7 +23,7 @@
 
 ---
 
-## 二、三大实证机理发现
+## 二、四大实证机理发现
 
 ### 发现 1：24 层混合架构 Logit Lens X 光与连续特征方向盘干预
 
@@ -48,6 +48,21 @@
 
 ![全组14方案受控评测与消融Booktabs三线表](../interp_m5/figures/table1_benchmark_ablation.png)
 
+### 发现 4：SAE 内部单义特征逐词观测、跨学科特异性消融与钳位取舍曲线
+
+![SAE单义特征逐词观测、跨学科模块消融与钳位取舍曲线](../interp_m5/figures/fig4_sae_feature_ablation.png)
+
+为验证 8,192 维 `TopKSAE` 究竟能否像“概念原子”一样在黑盒内部独立操控并量化其能力–损伤边界，我们在严格零泄露协议下补充了系统性特征观测与消融实验（见 [sae_feature_ablation.json](../interp_m5/results/sae_feature_ablation.json)）：
+1. **逐词单义特征观测与决策位预警（上图 `a`）**：
+   - `SAE #2755`（物理纯度 `98.7%`）在 `high_school_physics/test/121` 的 `44 / 84` 个 Token 上激活，并在核心物理词“**所受 (4.47) / 合 (3.61) / 外力 (2.42)**”精准达到峰值；`SAE #6215`（计网纯度 `96.7%`）在 `computer_network/test/19` 的 `35 / 88` 个 Token 上高亮“**发送 / 窗口 / 值 / 1000 / TCP**”（`max=3.23`）。
+   - 反篡改特征 `SAE #5773` 在翻供物理题 `physics/164` 前 **215 个题干/选项 Token 上激活严格为 `0.0`**，只在最后决策提示词 `\n\n` 上瞬间跳变到 **`3.35`**；仅用外部 `ext_train` 拟合的 8 特征纯 SAE 自门控（`ext_val` q80 阈值 `5.2868`），便将正式 200 题拆出 **`28/200` 高危组（`B0` 仅 `39.29%`）vs 其余 `172/200`（`70.93%`）**，区分度达 **31.6 个百分点**。
+2. **32 稀疏瓶颈保真与跨学科模块化消融（上图 `b`）**：
+   - 将第 18 层残差流替换为仅 32 维稀疏的 `TopKSAE` 重构输出，正式集仍保留 **`130 / 200`（`B0` 能力的 `97.7%`**，仅决策位替换 `KL = 0.0166`）。
+   - 按 `ext_train` 学科纯度挑出 Top-`256` 学科字典库做正交抹除（`κ=1.0`）：**切除操作系统特征库使操作系统单科净降 `−7.5%`，且其余四科影响严格 `0.0%` 零误伤**（同等规模随机 `Rand-256` 均值仅 `−1.0%`）；而马原、计网、历史保持 `0.0%` 体现早期第 1–17 层残差备份的 *Hydra 冗余效应*；相反，切除第 18 层物理术语库在 `κ=1.0 / 2.5` 下使物理反升 **`+2.5% / +5.0%`**，说明过度放大的第 18 层表层物理词片会与末层干扰项产生正相关的翻供诱导。
+3. **语义钳位（Clamping）收益–副作用取舍曲线（上图 `c`）**：
+   - 沿外部拟定的 `Contrast8` 正负特征轴对第 18 层强制钳位：无门控全量强推在 `β=+3.0` 达到峰值 `134/200`（`+6 / −5`, `KL=0.0342`），但继续加压至 `β=+4..+6` 会触发明显的 **过钳位悬崖**——救回题数停滞在 `+9` 而破坏题数骤增至 `−11 → −12 → −16`（总分跌至 `126/200`, `KL=0.1667`）。
+   - 引入纯 **SAE 自门控（仅在 28 道预警题开启）** 后，`134/200` 取得 **`+1 / −0` 零误伤**, `KL = 0.0026`（**分布偏移降低 13×**），即便在 `β=+6.0` 下误伤也收敛在 `−2` 题以内。这一对照清晰确立了 SAE 在本框架中的最佳工程定位：**高精度内部诊断传感器与路由器**，将可疑样本精准送入无副作用的头切除（`M5-Steer 67.5%`）或双候选聚焦思考（`M5-Ember 68.5%–69.5%`）。
+
 ---
 
 ## 三、关键实验复现命令
@@ -59,9 +74,13 @@ E:\AI\conda-envs\qwen35\python.exe FINALL/interp_m5/train_sae_and_circuits.py
 # 2. 运行零泄露探针、M5-Steer 零思考手术与 C5/C6/M5-Ember 正式 200 题对比
 E:\AI\conda-envs\qwen35\python.exe FINALL/interp_m5/run_m5_ember_eval.py
 
-# 3. 计算 physics/106 三态逐 Token 因果重放，并渲染 Goodfire 白底科研图与三线表
+# 3. 运行 SAE 内部逐词观测、跨学科特征消融与钳位取舍实验
+E:\AI\conda-envs\qwen35\python.exe FINALL/interp_m5/run_sae_feature_ablation.py
+
+# 4. 计算 physics/106 三态逐 Token 因果重放，并渲染 Goodfire 白底科研组图（Fig 1~4 + Table 1）
 E:\AI\conda-envs\qwen35\python.exe FINALL/interp_m5/prepare_token_replay.py
 D:\APP\ANACONDA\anaconda3\envs\school1\python.exe FINALL/interp_m5/plot_goodfire_figures.py
+D:\APP\ANACONDA\anaconda3\envs\school1\python.exe FINALL/interp_m5/plot_sae_ablation_figure.py
 ```
 
 ---

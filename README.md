@@ -50,10 +50,12 @@
 │   ├── ember_core.py                  # TopKSAE + Qwen3.5 混合架构 49 模块 DLA & 因果干预引擎
 │   ├── train_sae_and_circuits.py      # 8,192 维 SAE 训练、Auto-Interp 与篡改头因果定位
 │   ├── run_m5_ember_eval.py           # 零泄露探针、零 Token 手术与 C5/C6/M5-Ember 评测
+│   ├── run_sae_feature_ablation.py    # 8,192 维 SAE 单义观测、跨科模块化消融与钳位取舍实验
 │   ├── prepare_token_replay.py        # physics/106 三态逐 Token 置零因果归因重放
 │   ├── plot_goodfire_figures.py       # Matplotlib 渲染 Goodfire 白底极简科研组图与三线表
+│   ├── plot_sae_ablation_figure.py    # Matplotlib 渲染 Fig 4（SAE 逐词与特征消融取舍组图）
 │   ├── artifacts/ember_bundle.pt      # 4.43 MB 紧凑便携特征包（含 Top-512 SAE 与探针权重）
-│   ├── figures/                       # fig1~fig3 科研组图与 table1 三线表 (.png / .svg / .pdf)
+│   ├── figures/                       # fig1~fig4 科研组图与 table1 三线表 (.png / .svg / .pdf)
 │   ├── scan_24layers_and_cot.py       # 初版 24 层 Logit Lens 透视 + <think> 截断诊断
 │   ├── run_m5_probe_router.py         # 初版 M5-v1 线性探针路由
 │   └── results/                       # M5-Ember 逐题日志、摘要 JSON 与实验记录
@@ -105,11 +107,13 @@ python scripts/reproduce_portable.py --model-dir ./models/Qwen3.5-2B --dataset d
 ### 4. 复现 M5 可解释性与思考链拓展实验
 
 ```bash
-# 4. 复现 M5-Ember 机械可解释性、SAE 与 Goodfire 科研组图
+# 4. 复现 M5-Ember 机械可解释性、SAE 特征消融与 Goodfire 科研组图
 python interp_m5/train_sae_and_circuits.py --model-dir ./models/Qwen3.5-2B
 python interp_m5/run_m5_ember_eval.py --model-dir ./models/Qwen3.5-2B
+python interp_m5/run_sae_feature_ablation.py --model-dir ./models/Qwen3.5-2B
 python interp_m5/prepare_token_replay.py --model-dir ./models/Qwen3.5-2B
 python interp_m5/plot_goodfire_figures.py
+python interp_m5/plot_sae_ablation_figure.py
 ```
 
 <details>
