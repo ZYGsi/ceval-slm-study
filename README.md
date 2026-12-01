@@ -19,9 +19,11 @@
 | `C3` | 成员 B | `M3` 同预算对照：沿用 `B0` 初答后，第二轮作一般检查 | 135 / 200 | 67.50% | 100.0% | 400 | 18.20s |
 | `M4` | 成员 B | 主消融：选项 4 种循环排列采样 4 次，逆映射后投票 | 129 / 200 | 64.50% | 100.0% | 800 | 35.95s |
 | `C4` | 成员 B | 主消融对照：原序采样 4 次后直接投票 | 133 / 200 | 66.50% | 100.0% | 800 | 35.66s |
-| **`M5`** | **成员 C** | **进阶方案：外部 300 题训练内部激活探针，仅对 20% 高危题开 260 词 `<think>` 慢思考** | **137 / 200** | **68.50%** | **100.0%** | **240** | **83.4s*** |
+| `M5-v1` | 成员 C | 初版可解释性拓展：4D 激活探针 + 260 词按序 `<think>` | 137 / 200 | 68.50% | 100.0% | 240 | 83.4s* |
+| **`M5-Steer`** | **成员 C** | **零 Token 神经手术：预警 40 题切除篡改头 + `v_trust` 转向** | **135 / 200** | **67.50%** | **100.0%** | **200** | **9.79s** |
+| **`M5-Ember`** | **成员 C** | **Goodfire 全栈拓展：8192-SAE + 混合电路探针 + 冲突聚焦 `<think>`** | **137 / 200** | **68.50%** | **100.0%** | **240** | **123.91s*** |
 
-*\*注：`M5` 独立运行于同机同模型同 200 题，其中 200 题前置脑内扫描与 `B0` 复用阶段 21.9s，40 道报警题 `<think>` 慢思考耗时 61.5s，见 [m5_probe_router_formal200.md](interp_m5/results/m5_probe_router_formal200.md)。*
+*\*注：`M5-Ember` 同期完成同预算随机对照 `C5-RandomRoute`（133/200，66.50%）与无引导思考 `C6-UnguidedThink`（131/200，65.50%），在 $K=60$ 预算下最高达 `139/200 (69.50%)`；详见 [m5_ember_summary.json](interp_m5/results/m5_ember_summary.json) 与 [member_c_B0_M5_report.md](members/member_c_B0_M5_report.md)。*
 
 ---
 
@@ -44,10 +46,17 @@
 │   ├── check_module_b_m3_m4.py         # 成员 B 模块（M3/C3/M4/C4）独立核验脚本
 │   └── reproduce_portable.py          # 跨平台（CUDA/MPS/CPU）通用轻量复现脚本
 ├── results/                           # pilot 调参三轮快照 + formal 正式 3,400 条逐题 JSONL + replay_B0
-├── interp_m5/                         # 成员 C M5 可解释性与思考链拓展模块
-│   ├── scan_24layers_and_cot.py       # 24 层 Logit Lens 脑内透视 + <think> 中途截断因果诊断
-│   ├── run_m5_probe_router.py         # 外部 300 题探针训练 + 200 题快慢路由实测
-│   └── results/                       # 透视图表、截断轨迹与 200 题正式结果
+├── interp_m5/                         # 成员 C Goodfire 风格 M5-Ember 机械可解释性拓展模块
+│   ├── ember_core.py                  # TopKSAE + Qwen3.5 混合架构 49 模块 DLA & 因果干预引擎
+│   ├── train_sae_and_circuits.py      # 8,192 维 SAE 训练、Auto-Interp 与篡改头因果定位
+│   ├── run_m5_ember_eval.py           # 零泄露探针、零 Token 手术与 C5/C6/M5-Ember 评测
+│   ├── prepare_token_replay.py        # physics/106 三态逐 Token 置零因果归因重放
+│   ├── plot_goodfire_figures.py       # Matplotlib 渲染 Goodfire 白底极简科研组图与三线表
+│   ├── artifacts/ember_bundle.pt      # 4.43 MB 紧凑便携特征包（含 Top-512 SAE 与探针权重）
+│   ├── figures/                       # fig1~fig3 科研组图与 table1 三线表 (.png / .svg / .pdf)
+│   ├── scan_24layers_and_cot.py       # 初版 24 层 Logit Lens 透视 + <think> 截断诊断
+│   ├── run_m5_probe_router.py         # 初版 M5-v1 线性探针路由
+│   └── results/                       # M5-Ember 逐题日志、摘要 JSON 与实验记录
 └── members/                           # 三名成员各自模块报告与 3 分钟汇报讲稿提纲
     ├── member_a_M1_M2_report.md         # 成员 A：M1/M2 提示与少样本对照
     ├── member_b_M3_M4_report.md        # 成员 B：M3/M4 自检、投票消融与算力成本
@@ -96,11 +105,11 @@ python scripts/reproduce_portable.py --model-dir ./models/Qwen3.5-2B --dataset d
 ### 4. 复现 M5 可解释性与思考链拓展实验
 
 ```bash
-# 运行 24 层 Logit Lens 透视与 <think> 思考链中途截断实验
-python interp_m5/scan_24layers_and_cot.py --model-dir ./models/Qwen3.5-2B --mode all
-
-# 运行外部 300 题线性探针训练与 200 题快慢思考路由
-python interp_m5/run_m5_probe_router.py --model-dir ./models/Qwen3.5-2B
+# 4. 复现 M5-Ember 机械可解释性、SAE 与 Goodfire 科研组图
+python interp_m5/train_sae_and_circuits.py --model-dir ./models/Qwen3.5-2B
+python interp_m5/run_m5_ember_eval.py --model-dir ./models/Qwen3.5-2B
+python interp_m5/prepare_token_replay.py --model-dir ./models/Qwen3.5-2B
+python interp_m5/plot_goodfire_figures.py
 ```
 
 <details>

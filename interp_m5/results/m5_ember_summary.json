@@ -1,0 +1,838 @@
+{
+  "n_formal": 200,
+  "selected_protocol": "A_ContrastiveThink260",
+  "ext_val_protocol_scores": {
+    "A_ContrastiveThink260": 125,
+    "B_ContrastiveDirectCheck": 120,
+    "C_SteeredContrastiveThink260": 125
+  },
+  "ext_val_steer_best": {
+    "gate_m": 40,
+    "alpha": 1.5,
+    "knockout": true,
+    "va_correct": 127
+  },
+  "ext_val_steer_grid": [
+    {
+      "gate_m": 40,
+      "alpha": 0.0,
+      "knockout": true,
+      "va_correct": 125
+    },
+    {
+      "gate_m": 80,
+      "alpha": 0.0,
+      "knockout": true,
+      "va_correct": 124
+    },
+    {
+      "gate_m": 200,
+      "alpha": 0.0,
+      "knockout": true,
+      "va_correct": 120
+    },
+    {
+      "gate_m": 40,
+      "alpha": 1.5,
+      "knockout": false,
+      "va_correct": 124
+    },
+    {
+      "gate_m": 80,
+      "alpha": 1.5,
+      "knockout": false,
+      "va_correct": 123
+    },
+    {
+      "gate_m": 200,
+      "alpha": 1.5,
+      "knockout": false,
+      "va_correct": 119
+    },
+    {
+      "gate_m": 40,
+      "alpha": 1.5,
+      "knockout": true,
+      "va_correct": 127
+    },
+    {
+      "gate_m": 80,
+      "alpha": 1.5,
+      "knockout": true,
+      "va_correct": 124
+    },
+    {
+      "gate_m": 200,
+      "alpha": 1.5,
+      "knockout": true,
+      "va_correct": 116
+    },
+    {
+      "gate_m": 40,
+      "alpha": 2.5,
+      "knockout": false,
+      "va_correct": 124
+    },
+    {
+      "gate_m": 80,
+      "alpha": 2.5,
+      "knockout": false,
+      "va_correct": 122
+    },
+    {
+      "gate_m": 200,
+      "alpha": 2.5,
+      "knockout": false,
+      "va_correct": 115
+    },
+    {
+      "gate_m": 40,
+      "alpha": 2.5,
+      "knockout": true,
+      "va_correct": 127
+    },
+    {
+      "gate_m": 80,
+      "alpha": 2.5,
+      "knockout": true,
+      "va_correct": 123
+    },
+    {
+      "gate_m": 200,
+      "alpha": 2.5,
+      "knockout": true,
+      "va_correct": 116
+    }
+  ],
+  "auroc": {
+    "M5_Ember": 0.755,
+    "M5_v1": 0.7594,
+    "Raw_4096D": 0.6523
+  },
+  "roc_curves": {
+    "M5_Ember": [
+      {
+        "fpr": 0.0,
+        "tpr": 0.0
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.0
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.0451
+      },
+      {
+        "fpr": 0.0299,
+        "tpr": 0.1504
+      },
+      {
+        "fpr": 0.0448,
+        "tpr": 0.2556
+      },
+      {
+        "fpr": 0.0597,
+        "tpr": 0.3233
+      },
+      {
+        "fpr": 0.0597,
+        "tpr": 0.3759
+      },
+      {
+        "fpr": 0.0896,
+        "tpr": 0.4286
+      },
+      {
+        "fpr": 0.1045,
+        "tpr": 0.4436
+      },
+      {
+        "fpr": 0.1194,
+        "tpr": 0.4586
+      },
+      {
+        "fpr": 0.1343,
+        "tpr": 0.4812
+      },
+      {
+        "fpr": 0.1343,
+        "tpr": 0.5188
+      },
+      {
+        "fpr": 0.1343,
+        "tpr": 0.5564
+      },
+      {
+        "fpr": 0.1493,
+        "tpr": 0.5789
+      },
+      {
+        "fpr": 0.1493,
+        "tpr": 0.5865
+      },
+      {
+        "fpr": 0.1791,
+        "tpr": 0.6015
+      },
+      {
+        "fpr": 0.194,
+        "tpr": 0.609
+      },
+      {
+        "fpr": 0.2388,
+        "tpr": 0.6165
+      },
+      {
+        "fpr": 0.2537,
+        "tpr": 0.6541
+      },
+      {
+        "fpr": 0.2836,
+        "tpr": 0.7143
+      },
+      {
+        "fpr": 0.3284,
+        "tpr": 0.7218
+      },
+      {
+        "fpr": 0.3433,
+        "tpr": 0.7669
+      },
+      {
+        "fpr": 0.3731,
+        "tpr": 0.7744
+      },
+      {
+        "fpr": 0.4179,
+        "tpr": 0.8045
+      },
+      {
+        "fpr": 0.4627,
+        "tpr": 0.812
+      },
+      {
+        "fpr": 0.5373,
+        "tpr": 0.8195
+      },
+      {
+        "fpr": 0.6119,
+        "tpr": 0.8271
+      },
+      {
+        "fpr": 0.6866,
+        "tpr": 0.8647
+      },
+      {
+        "fpr": 0.7463,
+        "tpr": 0.9098
+      },
+      {
+        "fpr": 0.7761,
+        "tpr": 0.9248
+      },
+      {
+        "fpr": 0.8209,
+        "tpr": 0.9474
+      },
+      {
+        "fpr": 0.9254,
+        "tpr": 0.9774
+      },
+      {
+        "fpr": 0.9851,
+        "tpr": 0.985
+      },
+      {
+        "fpr": 0.9851,
+        "tpr": 0.985
+      },
+      {
+        "fpr": 0.9851,
+        "tpr": 0.985
+      },
+      {
+        "fpr": 0.9851,
+        "tpr": 0.985
+      },
+      {
+        "fpr": 0.9851,
+        "tpr": 0.985
+      },
+      {
+        "fpr": 0.9851,
+        "tpr": 0.9925
+      },
+      {
+        "fpr": 0.9851,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.9851,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      }
+    ],
+    "M5_v1": [
+      {
+        "fpr": 0.0,
+        "tpr": 0.0
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.0
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.0
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.0
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.0526
+      },
+      {
+        "fpr": 0.0299,
+        "tpr": 0.218
+      },
+      {
+        "fpr": 0.1194,
+        "tpr": 0.3233
+      },
+      {
+        "fpr": 0.1194,
+        "tpr": 0.3759
+      },
+      {
+        "fpr": 0.1343,
+        "tpr": 0.4511
+      },
+      {
+        "fpr": 0.1343,
+        "tpr": 0.4586
+      },
+      {
+        "fpr": 0.1343,
+        "tpr": 0.4962
+      },
+      {
+        "fpr": 0.1493,
+        "tpr": 0.5263
+      },
+      {
+        "fpr": 0.194,
+        "tpr": 0.5489
+      },
+      {
+        "fpr": 0.194,
+        "tpr": 0.5789
+      },
+      {
+        "fpr": 0.2239,
+        "tpr": 0.594
+      },
+      {
+        "fpr": 0.2537,
+        "tpr": 0.6015
+      },
+      {
+        "fpr": 0.2537,
+        "tpr": 0.6316
+      },
+      {
+        "fpr": 0.2687,
+        "tpr": 0.6391
+      },
+      {
+        "fpr": 0.3134,
+        "tpr": 0.6617
+      },
+      {
+        "fpr": 0.3284,
+        "tpr": 0.7068
+      },
+      {
+        "fpr": 0.3582,
+        "tpr": 0.7368
+      },
+      {
+        "fpr": 0.3731,
+        "tpr": 0.7669
+      },
+      {
+        "fpr": 0.4179,
+        "tpr": 0.7895
+      },
+      {
+        "fpr": 0.4627,
+        "tpr": 0.8195
+      },
+      {
+        "fpr": 0.4776,
+        "tpr": 0.8647
+      },
+      {
+        "fpr": 0.5373,
+        "tpr": 0.8722
+      },
+      {
+        "fpr": 0.597,
+        "tpr": 0.8872
+      },
+      {
+        "fpr": 0.6119,
+        "tpr": 0.9023
+      },
+      {
+        "fpr": 0.6716,
+        "tpr": 0.9173
+      },
+      {
+        "fpr": 0.7313,
+        "tpr": 0.9549
+      },
+      {
+        "fpr": 0.791,
+        "tpr": 0.9699
+      },
+      {
+        "fpr": 0.8955,
+        "tpr": 0.9774
+      },
+      {
+        "fpr": 0.9701,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      }
+    ],
+    "Raw_4096D": [
+      {
+        "fpr": 0.0,
+        "tpr": 0.0
+      },
+      {
+        "fpr": 0.1343,
+        "tpr": 0.3459
+      },
+      {
+        "fpr": 0.209,
+        "tpr": 0.4211
+      },
+      {
+        "fpr": 0.2388,
+        "tpr": 0.4361
+      },
+      {
+        "fpr": 0.2687,
+        "tpr": 0.4737
+      },
+      {
+        "fpr": 0.2836,
+        "tpr": 0.5038
+      },
+      {
+        "fpr": 0.2985,
+        "tpr": 0.5113
+      },
+      {
+        "fpr": 0.3134,
+        "tpr": 0.5263
+      },
+      {
+        "fpr": 0.3284,
+        "tpr": 0.5489
+      },
+      {
+        "fpr": 0.3433,
+        "tpr": 0.5489
+      },
+      {
+        "fpr": 0.3582,
+        "tpr": 0.5489
+      },
+      {
+        "fpr": 0.3582,
+        "tpr": 0.5564
+      },
+      {
+        "fpr": 0.3582,
+        "tpr": 0.5639
+      },
+      {
+        "fpr": 0.3731,
+        "tpr": 0.5639
+      },
+      {
+        "fpr": 0.3731,
+        "tpr": 0.5865
+      },
+      {
+        "fpr": 0.3731,
+        "tpr": 0.609
+      },
+      {
+        "fpr": 0.3731,
+        "tpr": 0.6391
+      },
+      {
+        "fpr": 0.3731,
+        "tpr": 0.6391
+      },
+      {
+        "fpr": 0.403,
+        "tpr": 0.6541
+      },
+      {
+        "fpr": 0.403,
+        "tpr": 0.6617
+      },
+      {
+        "fpr": 0.403,
+        "tpr": 0.6617
+      },
+      {
+        "fpr": 0.4179,
+        "tpr": 0.6767
+      },
+      {
+        "fpr": 0.4179,
+        "tpr": 0.6842
+      },
+      {
+        "fpr": 0.4328,
+        "tpr": 0.6842
+      },
+      {
+        "fpr": 0.4328,
+        "tpr": 0.6842
+      },
+      {
+        "fpr": 0.4776,
+        "tpr": 0.6842
+      },
+      {
+        "fpr": 0.4776,
+        "tpr": 0.6842
+      },
+      {
+        "fpr": 0.4776,
+        "tpr": 0.6917
+      },
+      {
+        "fpr": 0.4925,
+        "tpr": 0.7143
+      },
+      {
+        "fpr": 0.5075,
+        "tpr": 0.7218
+      },
+      {
+        "fpr": 0.5373,
+        "tpr": 0.7368
+      },
+      {
+        "fpr": 0.5373,
+        "tpr": 0.7519
+      },
+      {
+        "fpr": 0.5522,
+        "tpr": 0.7744
+      },
+      {
+        "fpr": 0.5821,
+        "tpr": 0.7744
+      },
+      {
+        "fpr": 0.5821,
+        "tpr": 0.782
+      },
+      {
+        "fpr": 0.5821,
+        "tpr": 0.7895
+      },
+      {
+        "fpr": 0.6119,
+        "tpr": 0.812
+      },
+      {
+        "fpr": 0.6269,
+        "tpr": 0.8195
+      },
+      {
+        "fpr": 0.7313,
+        "tpr": 0.8571
+      },
+      {
+        "fpr": 0.8657,
+        "tpr": 0.9098
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      }
+    ]
+  },
+  "stratification": {
+    "confident_160_b0_acc": 0.7125,
+    "alert_40_b0_acc": 0.475,
+    "alert_40_ember_acc": 0.575
+  },
+  "methods": {
+    "B0": {
+      "correct": 133,
+      "accuracy": 0.665,
+      "format_valid": 200,
+      "calls": 200,
+      "latency_s": 18.73,
+      "output_tokens": 800,
+      "by_subject": {
+        "high_school_physics": 0.55,
+        "computer_network": 0.575,
+        "operating_system": 0.625,
+        "high_school_history": 0.65,
+        "marxism": 0.925
+      }
+    },
+    "M5-Steer-ZeroToken": {
+      "correct": 135,
+      "accuracy": 0.675,
+      "format_valid": 200,
+      "calls": 200,
+      "latency_s": 9.79,
+      "output_tokens": 800,
+      "vs_b0": {
+        "delta_acc": 0.01,
+        "ci95_low": -0.025,
+        "ci95_high": 0.045,
+        "rescued": 8,
+        "broken": 6,
+        "mcnemar_p": 0.7905
+      },
+      "by_subject": {
+        "high_school_physics": 0.55,
+        "computer_network": 0.65,
+        "operating_system": 0.625,
+        "high_school_history": 0.625,
+        "marxism": 0.925
+      }
+    },
+    "C5-RandomRoute": {
+      "correct": 133,
+      "accuracy": 0.665,
+      "format_valid": 200,
+      "calls": 240,
+      "latency_s": 123.91,
+      "output_tokens": 10962,
+      "vs_b0": {
+        "delta_acc": 0.0,
+        "ci95_low": -0.03,
+        "ci95_high": 0.03,
+        "rescued": 4,
+        "broken": 4,
+        "mcnemar_p": 1.0
+      },
+      "by_subject": {
+        "high_school_physics": 0.575,
+        "computer_network": 0.6,
+        "operating_system": 0.575,
+        "high_school_history": 0.65,
+        "marxism": 0.925
+      }
+    },
+    "C6-UnguidedThink": {
+      "correct": 131,
+      "accuracy": 0.655,
+      "format_valid": 200,
+      "calls": 240,
+      "latency_s": 75.79,
+      "output_tokens": 11200,
+      "vs_b0": {
+        "delta_acc": -0.01,
+        "ci95_low": -0.05,
+        "ci95_high": 0.03,
+        "rescued": 8,
+        "broken": 10,
+        "mcnemar_p": 0.8145
+      },
+      "by_subject": {
+        "high_school_physics": 0.525,
+        "computer_network": 0.625,
+        "operating_system": 0.575,
+        "high_school_history": 0.625,
+        "marxism": 0.925
+      }
+    },
+    "M5-Ember": {
+      "correct": 137,
+      "accuracy": 0.685,
+      "format_valid": 200,
+      "calls": 240,
+      "latency_s": 123.91,
+      "output_tokens": 11070,
+      "vs_b0": {
+        "delta_acc": 0.02,
+        "ci95_low": -0.015,
+        "ci95_high": 0.055,
+        "rescued": 9,
+        "broken": 5,
+        "mcnemar_p": 0.424
+      },
+      "by_subject": {
+        "high_school_physics": 0.575,
+        "computer_network": 0.675,
+        "operating_system": 0.6,
+        "high_school_history": 0.65,
+        "marxism": 0.925
+      }
+    }
+  },
+  "k_curve": [
+    {
+      "k": 0,
+      "calls": 200,
+      "correct": 133,
+      "accuracy": 0.665,
+      "est_latency_s": 18.73
+    },
+    {
+      "k": 5,
+      "calls": 205,
+      "correct": 133,
+      "accuracy": 0.665,
+      "est_latency_s": 31.88
+    },
+    {
+      "k": 10,
+      "calls": 210,
+      "correct": 136,
+      "accuracy": 0.68,
+      "est_latency_s": 45.03
+    },
+    {
+      "k": 15,
+      "calls": 215,
+      "correct": 137,
+      "accuracy": 0.685,
+      "est_latency_s": 58.17
+    },
+    {
+      "k": 20,
+      "calls": 220,
+      "correct": 135,
+      "accuracy": 0.675,
+      "est_latency_s": 71.32
+    },
+    {
+      "k": 25,
+      "calls": 225,
+      "correct": 137,
+      "accuracy": 0.685,
+      "est_latency_s": 84.47
+    },
+    {
+      "k": 30,
+      "calls": 230,
+      "correct": 136,
+      "accuracy": 0.68,
+      "est_latency_s": 97.61
+    },
+    {
+      "k": 35,
+      "calls": 235,
+      "correct": 136,
+      "accuracy": 0.68,
+      "est_latency_s": 110.76
+    },
+    {
+      "k": 40,
+      "calls": 240,
+      "correct": 137,
+      "accuracy": 0.685,
+      "est_latency_s": 123.91
+    },
+    {
+      "k": 45,
+      "calls": 245,
+      "correct": 137,
+      "accuracy": 0.685,
+      "est_latency_s": 137.06
+    },
+    {
+      "k": 50,
+      "calls": 250,
+      "correct": 137,
+      "accuracy": 0.685,
+      "est_latency_s": 150.2
+    },
+    {
+      "k": 55,
+      "calls": 255,
+      "correct": 138,
+      "accuracy": 0.69,
+      "est_latency_s": 163.35
+    },
+    {
+      "k": 60,
+      "calls": 260,
+      "correct": 139,
+      "accuracy": 0.695,
+      "est_latency_s": 176.5
+    }
+  ],
+  "epistemic_top16_global_sae_ids": [
+    5773,
+    3411,
+    326,
+    2674,
+    3880,
+    7754,
+    6643,
+    423,
+    4507,
+    1572,
+    5586,
+    3197,
+    2460,
+    7449,
+    6215,
+    4712
+  ],
+  "best_reg": 0.5
+}

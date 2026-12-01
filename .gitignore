@@ -10,6 +10,7 @@ __pycache__/
 *.safetensors
 *.bin
 *.pt
+!interp_m5/artifacts/ember_bundle.pt
 *.pth
 models/
 experiment-history.bundle

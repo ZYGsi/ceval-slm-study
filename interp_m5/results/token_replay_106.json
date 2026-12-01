@@ -1,0 +1,2673 @@
+{
+  "question_key": "high_school_physics/test/106",
+  "gold": "B",
+  "conditions": [
+    {
+      "mode": "b0",
+      "probs": [
+        0.0799,
+        0.358,
+        0.1026,
+        0.4596
+      ],
+      "pick": "D",
+      "weighted_B_share": 0.226,
+      "tokens": [
+        {
+          "text": "2",
+          "kl_nats": 0.0011,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "0",
+          "kl_nats": 0.0031,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "2",
+          "kl_nats": 0.0012,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0034,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "年",
+          "kl_nats": 0.0034,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "4",
+          "kl_nats": 0.0034,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "月",
+          "kl_nats": 0.0012,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "8",
+          "kl_nats": 0.0007,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "日",
+          "kl_nats": 0.0034,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "2",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "2",
+          "kl_nats": 0.0007,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "时",
+          "kl_nats": 0.0072,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0034,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "分",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "在台湾",
+          "kl_nats": 0.0014,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "花",
+          "kl_nats": 0.0031,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "莲",
+          "kl_nats": 0.0007,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "县",
+          "kl_nats": 0.0031,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "发生",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "6",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0066,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0063,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "级",
+          "kl_nats": 0.0036,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "震",
+          "kl_nats": 0.0034,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "源",
+          "kl_nats": 0.0063,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "深度",
+          "kl_nats": 0.0146,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "7",
+          "kl_nats": 0.0068,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "km",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0034,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0073,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "小区的",
+          "kl_nats": 0.0034,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "几",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "幢",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "高楼",
+          "kl_nats": 0.0034,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "里的",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "居民",
+          "kl_nats": 0.0132,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "反映",
+          "kl_nats": 0.0102,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "“",
+          "kl_nats": 0.0034,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "震",
+          "kl_nats": 0.0105,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "感",
+          "kl_nats": 0.0088,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "明显",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "”，",
+          "kl_nats": 0.0131,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "而",
+          "kl_nats": 0.0161,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.0056,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "市民",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "普遍",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "反映",
+          "kl_nats": 0.0018,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "“",
+          "kl_nats": 0.007,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "没有",
+          "kl_nats": 0.0224,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "感觉",
+          "kl_nats": 0.0028,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "”。",
+          "kl_nats": 0.0058,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "针对",
+          "kl_nats": 0.0146,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "这一",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "事件",
+          "kl_nats": 0.0078,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "下列",
+          "kl_nats": 0.0138,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "同学",
+          "kl_nats": 0.0033,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "的认识",
+          "kl_nats": 0.0123,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "中",
+          "kl_nats": 0.0031,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "科学合理",
+          "kl_nats": 0.0078,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "的是",
+          "kl_nats": 0.0116,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "____",
+          "kl_nats": 0.0033,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "A",
+          "kl_nats": 0.0704,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0114,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": " X",
+          "kl_nats": 0.0047,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "市民",
+          "kl_nats": 0.0034,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "没有",
+          "kl_nats": 0.0033,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "感觉",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "是因为",
+          "kl_nats": 0.0052,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0365,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "波",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "到达",
+          "kl_nats": 0.0062,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.0113,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "市",
+          "kl_nats": 0.004,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "时",
+          "kl_nats": 0.0007,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0068,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "还未",
+          "kl_nats": 0.0039,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "发生",
+          "kl_nats": 0.0081,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "受",
+          "kl_nats": 0.0006,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "迫",
+          "kl_nats": 0.0057,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "振动",
+          "kl_nats": 0.0155,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "B",
+          "kl_nats": 0.1104,
+          "push_B": 0.875,
+          "share_B": 0.9206
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0191,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0092,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "小区",
+          "kl_nats": 0.0158,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "高",
+          "kl_nats": 0.0122,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "楼的",
+          "kl_nats": 0.0243,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "固有",
+          "kl_nats": 0.0131,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "频率",
+          "kl_nats": 0.0697,
+          "push_B": -0.75,
+          "share_B": 0.1091
+        },
+        {
+          "text": "与",
+          "kl_nats": 0.0749,
+          "push_B": -0.75,
+          "share_B": 0.1091
+        },
+        {
+          "text": "当时",
+          "kl_nats": 0.0137,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0034,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "波的",
+          "kl_nats": 0.0025,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "频率",
+          "kl_nats": 0.0006,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "更加",
+          "kl_nats": 0.0551,
+          "push_B": -0.625,
+          "share_B": 0.148
+        },
+        {
+          "text": "接近",
+          "kl_nats": 0.0376,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "C",
+          "kl_nats": 0.1186,
+          "push_B": 0.75,
+          "share_B": 0.8909
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.052,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0018,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "波",
+          "kl_nats": 0.018,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "在",
+          "kl_nats": 0.0066,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.0534,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "市",
+          "kl_nats": 0.0073,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "发生",
+          "kl_nats": 0.0073,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "叠加",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0092,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0092,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.012,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "小区",
+          "kl_nats": 0.0059,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "处在",
+          "kl_nats": 0.0114,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "振动",
+          "kl_nats": 0.0012,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "加强",
+          "kl_nats": 0.0142,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "带上",
+          "kl_nats": 0.0077,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0006,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.0059,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "市民",
+          "kl_nats": 0.0033,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "恰",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "好处",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "在",
+          "kl_nats": 0.0034,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "振动",
+          "kl_nats": 0.0066,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "减弱",
+          "kl_nats": 0.0143,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "带上",
+          "kl_nats": 0.0048,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "D",
+          "kl_nats": 0.5974,
+          "push_B": -2.375,
+          "share_B": 0.0013
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0224,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "应对",
+          "kl_nats": 0.006,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0172,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "小区",
+          "kl_nats": 0.0063,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "的高",
+          "kl_nats": 0.0077,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "楼",
+          "kl_nats": 0.014,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "采取",
+          "kl_nats": 0.0045,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "物理",
+          "kl_nats": 0.0095,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "措施",
+          "kl_nats": 0.0326,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "改变",
+          "kl_nats": 0.0048,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "它们的",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "固有",
+          "kl_nats": 0.0262,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "频率",
+          "kl_nats": 0.0154,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "以防止",
+          "kl_nats": 0.0095,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0224,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "危害",
+          "kl_nats": 0.0116,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        }
+      ]
+    },
+    {
+      "mode": "knockout",
+      "probs": [
+        0.0933,
+        0.418,
+        0.1198,
+        0.3689
+      ],
+      "pick": "B",
+      "weighted_B_share": 0.489,
+      "tokens": [
+        {
+          "text": "2",
+          "kl_nats": 0.0018,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "0",
+          "kl_nats": 0.002,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "2",
+          "kl_nats": 0.0019,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0038,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "年",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "4",
+          "kl_nats": 0.0019,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "月",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "8",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "日",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "2",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "2",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "时",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "分",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "在台湾",
+          "kl_nats": 0.0033,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "花",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "莲",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "县",
+          "kl_nats": 0.0035,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "发生",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "6",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0038,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "级",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0034,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "震",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "源",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "深度",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "7",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "km",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0077,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "小区的",
+          "kl_nats": 0.0047,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "几",
+          "kl_nats": 0.0007,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "幢",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "高楼",
+          "kl_nats": 0.0009,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "里的",
+          "kl_nats": 0.0019,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "居民",
+          "kl_nats": 0.0116,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "反映",
+          "kl_nats": 0.0116,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "“",
+          "kl_nats": 0.0047,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "震",
+          "kl_nats": 0.0045,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "感",
+          "kl_nats": 0.0031,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "明显",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "”，",
+          "kl_nats": 0.0038,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "而",
+          "kl_nats": 0.0116,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.0017,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "市民",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "普遍",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "反映",
+          "kl_nats": 0.0019,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "“",
+          "kl_nats": 0.0068,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "没有",
+          "kl_nats": 0.0115,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "感觉",
+          "kl_nats": 0.0032,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "”。",
+          "kl_nats": 0.0055,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "针对",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "这一",
+          "kl_nats": 0.0007,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "事件",
+          "kl_nats": 0.0007,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0007,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "下列",
+          "kl_nats": 0.0068,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "同学",
+          "kl_nats": 0.0033,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "的认识",
+          "kl_nats": 0.0149,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "中",
+          "kl_nats": 0.0034,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "科学合理",
+          "kl_nats": 0.0073,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "的是",
+          "kl_nats": 0.0044,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "____",
+          "kl_nats": 0.0028,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "A",
+          "kl_nats": 0.0688,
+          "push_B": 0.5,
+          "share_B": 0.8022
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0192,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": " X",
+          "kl_nats": 0.0033,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "市民",
+          "kl_nats": 0.0047,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "没有",
+          "kl_nats": 0.0007,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "感觉",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "是因为",
+          "kl_nats": 0.0068,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0209,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "波",
+          "kl_nats": 0.0006,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "到达",
+          "kl_nats": 0.0094,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.009,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "市",
+          "kl_nats": 0.0094,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "时",
+          "kl_nats": 0.0038,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0047,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "还未",
+          "kl_nats": 0.0017,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "发生",
+          "kl_nats": 0.0081,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "受",
+          "kl_nats": 0.0032,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "迫",
+          "kl_nats": 0.0037,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "振动",
+          "kl_nats": 0.0157,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "B",
+          "kl_nats": 0.0644,
+          "push_B": 0.625,
+          "share_B": 0.852
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0018,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0077,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "小区",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "高",
+          "kl_nats": 0.0035,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "楼的",
+          "kl_nats": 0.0117,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "固有",
+          "kl_nats": 0.0082,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "频率",
+          "kl_nats": 0.029,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "与",
+          "kl_nats": 0.0329,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "当时",
+          "kl_nats": 0.0047,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0055,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "波的",
+          "kl_nats": 0.0032,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "频率",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "更加",
+          "kl_nats": 0.0204,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "接近",
+          "kl_nats": 0.0251,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "C",
+          "kl_nats": 0.1329,
+          "push_B": 0.625,
+          "share_B": 0.852
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0309,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0019,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "波",
+          "kl_nats": 0.0133,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "在",
+          "kl_nats": 0.0038,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.035,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "市",
+          "kl_nats": 0.0047,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "发生",
+          "kl_nats": 0.0082,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "叠加",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0017,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0064,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0064,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "小区",
+          "kl_nats": 0.0037,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "处在",
+          "kl_nats": 0.008,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "振动",
+          "kl_nats": 0.0032,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "加强",
+          "kl_nats": 0.0133,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "带上",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0019,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.0031,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "市民",
+          "kl_nats": 0.0017,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "恰",
+          "kl_nats": 0.0008,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "好处",
+          "kl_nats": 0.0008,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "在",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "振动",
+          "kl_nats": 0.0038,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "减弱",
+          "kl_nats": 0.0085,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "带上",
+          "kl_nats": 0.0041,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "D",
+          "kl_nats": 0.2769,
+          "push_B": -1.5,
+          "share_B": 0.0148
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0044,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "应对",
+          "kl_nats": 0.0036,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0089,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.003,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "小区",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "的高",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "楼",
+          "kl_nats": 0.0076,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "采取",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "物理",
+          "kl_nats": 0.003,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "措施",
+          "kl_nats": 0.0135,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "改变",
+          "kl_nats": 0.0028,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "它们的",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "固有",
+          "kl_nats": 0.0137,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "频率",
+          "kl_nats": 0.0055,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "以防止",
+          "kl_nats": 0.0068,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0099,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "危害",
+          "kl_nats": 0.0069,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        }
+      ]
+    },
+    {
+      "mode": "ember",
+      "probs": [
+        0.0027,
+        0.9118,
+        0.0454,
+        0.0401
+      ],
+      "pick": "B",
+      "weighted_B_share": 0.268,
+      "tokens": [
+        {
+          "text": "2",
+          "kl_nats": 0.0034,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "0",
+          "kl_nats": 0.0007,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "2",
+          "kl_nats": 0.0003,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "年",
+          "kl_nats": 0.0024,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "4",
+          "kl_nats": 0.0003,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "月",
+          "kl_nats": 0.0006,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0014,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "8",
+          "kl_nats": 0.0003,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "日",
+          "kl_nats": 0.0006,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "2",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "2",
+          "kl_nats": 0.0006,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "时",
+          "kl_nats": 0.0025,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0004,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0003,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "分",
+          "kl_nats": 0.0006,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "在台湾",
+          "kl_nats": 0.0004,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "花",
+          "kl_nats": 0.0014,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "莲",
+          "kl_nats": 0.0003,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "县",
+          "kl_nats": 0.0007,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "发生",
+          "kl_nats": 0.0004,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "6",
+          "kl_nats": 0.0014,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0018,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "1",
+          "kl_nats": 0.0027,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "级",
+          "kl_nats": 0.0011,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0027,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0015,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "震",
+          "kl_nats": 0.0004,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "源",
+          "kl_nats": 0.005,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "深度",
+          "kl_nats": 0.0075,
+          "push_B": -0.625,
+          "share_B": 0.148
+        },
+        {
+          "text": "7",
+          "kl_nats": 0.0051,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "km",
+          "kl_nats": 0.0038,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0003,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0088,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "小区的",
+          "kl_nats": 0.0004,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "几",
+          "kl_nats": 0.0004,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "幢",
+          "kl_nats": 0.0006,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "高楼",
+          "kl_nats": 0.0017,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "里的",
+          "kl_nats": 0.0006,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "居民",
+          "kl_nats": 0.0115,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "反映",
+          "kl_nats": 0.0094,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "“",
+          "kl_nats": 0.0038,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "震",
+          "kl_nats": 0.0084,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "感",
+          "kl_nats": 0.0074,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "明显",
+          "kl_nats": 0.0015,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "”，",
+          "kl_nats": 0.0068,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "而",
+          "kl_nats": 0.0156,
+          "push_B": 0.5,
+          "share_B": 0.8022
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.008,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "市民",
+          "kl_nats": 0.0003,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "普遍",
+          "kl_nats": 0.0023,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "反映",
+          "kl_nats": 0.0003,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "“",
+          "kl_nats": 0.0061,
+          "push_B": 0.5,
+          "share_B": 0.8022
+        },
+        {
+          "text": "没有",
+          "kl_nats": 0.0211,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "感觉",
+          "kl_nats": 0.0035,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "”。",
+          "kl_nats": 0.0094,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "针对",
+          "kl_nats": 0.0073,
+          "push_B": -0.625,
+          "share_B": 0.148
+        },
+        {
+          "text": "这一",
+          "kl_nats": 0.0015,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "事件",
+          "kl_nats": 0.0023,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0037,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "下列",
+          "kl_nats": 0.0046,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "同学",
+          "kl_nats": 0.0023,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "的认识",
+          "kl_nats": 0.0072,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "中",
+          "kl_nats": 0.0016,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "科学合理",
+          "kl_nats": 0.0051,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "的是",
+          "kl_nats": 0.0042,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "____",
+          "kl_nats": 0.004,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "A",
+          "kl_nats": 0.1701,
+          "push_B": 1.125,
+          "share_B": 0.9589
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0252,
+          "push_B": 0.875,
+          "share_B": 0.9206
+        },
+        {
+          "text": " X",
+          "kl_nats": 0.002,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "市民",
+          "kl_nats": 0.0019,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "没有",
+          "kl_nats": 0.0056,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "感觉",
+          "kl_nats": 0.0069,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "是因为",
+          "kl_nats": 0.0042,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0427,
+          "push_B": 0.5,
+          "share_B": 0.8022
+        },
+        {
+          "text": "波",
+          "kl_nats": 0.0008,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "到达",
+          "kl_nats": 0.007,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.0022,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "市",
+          "kl_nats": 0.0027,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "时",
+          "kl_nats": 0.0004,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0046,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "还未",
+          "kl_nats": 0.001,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "发生",
+          "kl_nats": 0.0051,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "受",
+          "kl_nats": 0.0001,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "迫",
+          "kl_nats": 0.0019,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "振动",
+          "kl_nats": 0.0219,
+          "push_B": -1.0,
+          "share_B": 0.0573
+        },
+        {
+          "text": "B",
+          "kl_nats": 0.1848,
+          "push_B": 1.625,
+          "share_B": 0.9895
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0042,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0248,
+          "push_B": -0.75,
+          "share_B": 0.1091
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0093,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "小区",
+          "kl_nats": 0.013,
+          "push_B": -0.625,
+          "share_B": 0.148
+        },
+        {
+          "text": "高",
+          "kl_nats": 0.0167,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "楼的",
+          "kl_nats": 0.0203,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "固有",
+          "kl_nats": 0.0108,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "频率",
+          "kl_nats": 0.0523,
+          "push_B": -1.375,
+          "share_B": 0.0208
+        },
+        {
+          "text": "与",
+          "kl_nats": 0.0647,
+          "push_B": -1.5,
+          "share_B": 0.0148
+        },
+        {
+          "text": "当时",
+          "kl_nats": 0.0075,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0028,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "波的",
+          "kl_nats": 0.0019,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "频率",
+          "kl_nats": 0.0015,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "更加",
+          "kl_nats": 0.0454,
+          "push_B": -1.125,
+          "share_B": 0.0411
+        },
+        {
+          "text": "接近",
+          "kl_nats": 0.0459,
+          "push_B": 0.625,
+          "share_B": 0.852
+        },
+        {
+          "text": "C",
+          "kl_nats": 0.3203,
+          "push_B": 1.375,
+          "share_B": 0.9792
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0633,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.0007,
+          "push_B": 0.125,
+          "share_B": 0.5866
+        },
+        {
+          "text": "波",
+          "kl_nats": 0.0177,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "在",
+          "kl_nats": 0.004,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.0541,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "市",
+          "kl_nats": 0.0035,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "发生",
+          "kl_nats": 0.0061,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "叠加",
+          "kl_nats": 0.0004,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.01,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0129,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0107,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "小区",
+          "kl_nats": 0.0119,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "处在",
+          "kl_nats": 0.0129,
+          "push_B": 0.375,
+          "share_B": 0.7408
+        },
+        {
+          "text": "振动",
+          "kl_nats": 0.0004,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "加强",
+          "kl_nats": 0.016,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "带上",
+          "kl_nats": 0.0052,
+          "push_B": -0.5,
+          "share_B": 0.1978
+        },
+        {
+          "text": "，",
+          "kl_nats": 0.0013,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "X",
+          "kl_nats": 0.0107,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "市民",
+          "kl_nats": 0.0049,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "恰",
+          "kl_nats": 0.0029,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "好处",
+          "kl_nats": 0.0037,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "在",
+          "kl_nats": 0.0014,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "振动",
+          "kl_nats": 0.0027,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "减弱",
+          "kl_nats": 0.0256,
+          "push_B": -0.625,
+          "share_B": 0.148
+        },
+        {
+          "text": "带上",
+          "kl_nats": 0.008,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "D",
+          "kl_nats": 0.1568,
+          "push_B": -4.625,
+          "share_B": 0.0
+        },
+        {
+          "text": ".",
+          "kl_nats": 0.0019,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "应对",
+          "kl_nats": 0.0042,
+          "push_B": 0.25,
+          "share_B": 0.6682
+        },
+        {
+          "text": "绣",
+          "kl_nats": 0.0097,
+          "push_B": -0.75,
+          "share_B": 0.1091
+        },
+        {
+          "text": "湖",
+          "kl_nats": 0.0014,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "小区",
+          "kl_nats": 0.0023,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "的高",
+          "kl_nats": 0.0035,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "楼",
+          "kl_nats": 0.004,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "采取",
+          "kl_nats": 0.0004,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "物理",
+          "kl_nats": 0.0028,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "措施",
+          "kl_nats": 0.0162,
+          "push_B": -1.0,
+          "share_B": 0.0573
+        },
+        {
+          "text": "改变",
+          "kl_nats": 0.0033,
+          "push_B": -0.125,
+          "share_B": 0.4134
+        },
+        {
+          "text": "它们的",
+          "kl_nats": 0.0004,
+          "push_B": 0.0,
+          "share_B": 0.5
+        },
+        {
+          "text": "固有",
+          "kl_nats": 0.0139,
+          "push_B": -0.875,
+          "share_B": 0.0794
+        },
+        {
+          "text": "频率",
+          "kl_nats": 0.0033,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        },
+        {
+          "text": "以防止",
+          "kl_nats": 0.0035,
+          "push_B": -0.375,
+          "share_B": 0.2592
+        },
+        {
+          "text": "地震",
+          "kl_nats": 0.007,
+          "push_B": -0.625,
+          "share_B": 0.148
+        },
+        {
+          "text": "危害",
+          "kl_nats": 0.0019,
+          "push_B": -0.25,
+          "share_B": 0.3318
+        }
+      ]
+    }
+  ]
+}
