@@ -1,0 +1,494 @@
+{
+  "metadata": {
+    "dataset": "data\\formal.jsonl",
+    "data_sha256": "10b1ca07c88a96ffc28891fa32a681f0e9dc3ec2ce98f7a4bfb0ac505f4a8474",
+    "examples": "data\\examples.jsonl",
+    "examples_sha256": "912d3fb7b82fa25f01bfbaa2d0fd0d00ac17670c8c538a0e0f15b8aad1ba81f6",
+    "manifest": "data\\manifest.json",
+    "manifest_sha256": "25debba8c4ecfa5bacafaa5d84e00014fb97c79afca813ea39b481fb7cf18687",
+    "model": "Qwen/Qwen3.5-2B",
+    "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "model_file": "model.safetensors-00001-of-00001.safetensors",
+    "weights_sha256": "aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1",
+    "model_config_sha256": "ed1c1723241f23f7f4e23430759cbd7dcfb4103cbdfe052bfe7626b57c2615b4",
+    "chat_template_sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "git_commit": "2f36674c90ad1cd0b4c57e64a8a3d6068f21af40",
+    "runner_sha256": "fcff2378a702a0efd827abb7f1710ec8b3678993fdee4d69d9a0d80b2e2463eb",
+    "methods_sha256": "ba6fc097b0d0ff868408fa3e1a0076faa5f1dcfece6b2b7370e3f5bb4b6e3892",
+    "batch_size": 16,
+    "max_new_tokens": 96,
+    "seed": 20261122,
+    "non_thinking": true,
+    "precision": "BF16",
+    "sampling": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 0
+    },
+    "methods": [
+      "B0",
+      "M1",
+      "C1",
+      "M2",
+      "C2",
+      "M3",
+      "C3",
+      "M4",
+      "C4"
+    ],
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.10.22",
+    "candidate_from": "results\\pilot_final\\summary.json",
+    "candidate_from_sha256": "466ddb7e92fb35f141f2f332c3df5be7f69797e1d878c277755b36efda1b315c",
+    "started_at": "2026-11-22T18:28:55+08:00",
+    "completed_at": "2026-11-22T18:32:40+08:00",
+    "torch": "2.9.1+cu128",
+    "torch_cuda": "12.8",
+    "transformers": "5.20.2",
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "model_load_seconds": 2.984123599999293,
+    "warmup_seconds": 1.3856249999989814,
+    "peak_cuda_allocated_gib": 4.855018615722656,
+    "run_wall_s": 224.9737580999972
+  },
+  "methods": {
+    "B0": {
+      "n": 200,
+      "correct": 133,
+      "accuracy": 0.665,
+      "format_valid": 200,
+      "format_rate": 1.0,
+      "truncated": 0,
+      "total_latency_s": 8.550841099997342,
+      "mean_latency_s": 0.04275420549998671,
+      "calls": 200,
+      "generate_batches": 13,
+      "input_tokens": 26608,
+      "output_tokens": 800,
+      "subjects": {
+        "computer_network": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575
+        },
+        "high_school_history": {
+          "n": 40,
+          "correct": 26,
+          "accuracy": 0.65
+        },
+        "high_school_physics": {
+          "n": 40,
+          "correct": 22,
+          "accuracy": 0.55
+        },
+        "marxism": {
+          "n": 40,
+          "correct": 37,
+          "accuracy": 0.925
+        },
+        "operating_system": {
+          "n": 40,
+          "correct": 25,
+          "accuracy": 0.625
+        }
+      }
+    },
+    "M1": {
+      "n": 200,
+      "correct": 119,
+      "accuracy": 0.595,
+      "format_valid": 199,
+      "format_rate": 0.995,
+      "truncated": 1,
+      "total_latency_s": 27.033044799998606,
+      "mean_latency_s": 0.13516522399999303,
+      "calls": 200,
+      "generate_batches": 13,
+      "input_tokens": 27208,
+      "output_tokens": 4058,
+      "subjects": {
+        "computer_network": {
+          "n": 40,
+          "correct": 19,
+          "accuracy": 0.475
+        },
+        "high_school_history": {
+          "n": 40,
+          "correct": 26,
+          "accuracy": 0.65
+        },
+        "high_school_physics": {
+          "n": 40,
+          "correct": 19,
+          "accuracy": 0.475
+        },
+        "marxism": {
+          "n": 40,
+          "correct": 35,
+          "accuracy": 0.875
+        },
+        "operating_system": {
+          "n": 40,
+          "correct": 20,
+          "accuracy": 0.5
+        }
+      }
+    },
+    "C1": {
+      "n": 200,
+      "correct": 121,
+      "accuracy": 0.605,
+      "format_valid": 176,
+      "format_rate": 0.88,
+      "truncated": 21,
+      "total_latency_s": 42.50106609999057,
+      "mean_latency_s": 0.21250533049995282,
+      "calls": 200,
+      "generate_batches": 13,
+      "input_tokens": 26408,
+      "output_tokens": 9230,
+      "subjects": {
+        "computer_network": {
+          "n": 40,
+          "correct": 21,
+          "accuracy": 0.525
+        },
+        "high_school_history": {
+          "n": 40,
+          "correct": 26,
+          "accuracy": 0.65
+        },
+        "high_school_physics": {
+          "n": 40,
+          "correct": 19,
+          "accuracy": 0.475
+        },
+        "marxism": {
+          "n": 40,
+          "correct": 35,
+          "accuracy": 0.875
+        },
+        "operating_system": {
+          "n": 40,
+          "correct": 20,
+          "accuracy": 0.5
+        }
+      }
+    },
+    "M2": {
+      "n": 200,
+      "correct": 134,
+      "accuracy": 0.67,
+      "format_valid": 200,
+      "format_rate": 1.0,
+      "truncated": 0,
+      "total_latency_s": 15.166971399998147,
+      "mean_latency_s": 0.07583485699999074,
+      "calls": 200,
+      "generate_batches": 13,
+      "input_tokens": 55208,
+      "output_tokens": 1026,
+      "subjects": {
+        "computer_network": {
+          "n": 40,
+          "correct": 24,
+          "accuracy": 0.6
+        },
+        "high_school_history": {
+          "n": 40,
+          "correct": 28,
+          "accuracy": 0.7
+        },
+        "high_school_physics": {
+          "n": 40,
+          "correct": 25,
+          "accuracy": 0.625
+        },
+        "marxism": {
+          "n": 40,
+          "correct": 35,
+          "accuracy": 0.875
+        },
+        "operating_system": {
+          "n": 40,
+          "correct": 22,
+          "accuracy": 0.55
+        }
+      }
+    },
+    "C2": {
+      "n": 200,
+      "correct": 133,
+      "accuracy": 0.665,
+      "format_valid": 200,
+      "format_rate": 1.0,
+      "truncated": 0,
+      "total_latency_s": 15.174821900003735,
+      "mean_latency_s": 0.07587410950001867,
+      "calls": 200,
+      "generate_batches": 13,
+      "input_tokens": 55208,
+      "output_tokens": 1000,
+      "subjects": {
+        "computer_network": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575
+        },
+        "high_school_history": {
+          "n": 40,
+          "correct": 29,
+          "accuracy": 0.725
+        },
+        "high_school_physics": {
+          "n": 40,
+          "correct": 24,
+          "accuracy": 0.6
+        },
+        "marxism": {
+          "n": 40,
+          "correct": 34,
+          "accuracy": 0.85
+        },
+        "operating_system": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575
+        }
+      }
+    },
+    "M3": {
+      "n": 200,
+      "correct": 136,
+      "accuracy": 0.68,
+      "format_valid": 200,
+      "format_rate": 1.0,
+      "truncated": 0,
+      "total_latency_s": 17.91283609999664,
+      "mean_latency_s": 0.0895641804999832,
+      "calls": 400,
+      "generate_batches": 26,
+      "input_tokens": 56216,
+      "output_tokens": 1600,
+      "subjects": {
+        "computer_network": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575
+        },
+        "high_school_history": {
+          "n": 40,
+          "correct": 26,
+          "accuracy": 0.65
+        },
+        "high_school_physics": {
+          "n": 40,
+          "correct": 25,
+          "accuracy": 0.625
+        },
+        "marxism": {
+          "n": 40,
+          "correct": 37,
+          "accuracy": 0.925
+        },
+        "operating_system": {
+          "n": 40,
+          "correct": 25,
+          "accuracy": 0.625
+        }
+      }
+    },
+    "C3": {
+      "n": 200,
+      "correct": 135,
+      "accuracy": 0.675,
+      "format_valid": 200,
+      "format_rate": 1.0,
+      "truncated": 0,
+      "total_latency_s": 18.198231499995018,
+      "mean_latency_s": 0.09099115749997509,
+      "calls": 400,
+      "generate_batches": 26,
+      "input_tokens": 55216,
+      "output_tokens": 1600,
+      "subjects": {
+        "computer_network": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575
+        },
+        "high_school_history": {
+          "n": 40,
+          "correct": 26,
+          "accuracy": 0.65
+        },
+        "high_school_physics": {
+          "n": 40,
+          "correct": 24,
+          "accuracy": 0.6
+        },
+        "marxism": {
+          "n": 40,
+          "correct": 37,
+          "accuracy": 0.925
+        },
+        "operating_system": {
+          "n": 40,
+          "correct": 25,
+          "accuracy": 0.625
+        }
+      }
+    },
+    "M4": {
+      "n": 200,
+      "correct": 129,
+      "accuracy": 0.645,
+      "format_valid": 200,
+      "format_rate": 1.0,
+      "truncated": 0,
+      "total_latency_s": 35.95367840000836,
+      "mean_latency_s": 0.1797683920000418,
+      "calls": 800,
+      "generate_batches": 52,
+      "input_tokens": 106433,
+      "output_tokens": 3216,
+      "subjects": {
+        "computer_network": {
+          "n": 40,
+          "correct": 20,
+          "accuracy": 0.5
+        },
+        "high_school_history": {
+          "n": 40,
+          "correct": 25,
+          "accuracy": 0.625
+        },
+        "high_school_physics": {
+          "n": 40,
+          "correct": 26,
+          "accuracy": 0.65
+        },
+        "marxism": {
+          "n": 40,
+          "correct": 36,
+          "accuracy": 0.9
+        },
+        "operating_system": {
+          "n": 40,
+          "correct": 22,
+          "accuracy": 0.55
+        }
+      }
+    },
+    "C4": {
+      "n": 200,
+      "correct": 133,
+      "accuracy": 0.665,
+      "format_valid": 200,
+      "format_rate": 1.0,
+      "truncated": 0,
+      "total_latency_s": 35.66498080000747,
+      "mean_latency_s": 0.17832490400003734,
+      "calls": 800,
+      "generate_batches": 52,
+      "input_tokens": 106432,
+      "output_tokens": 3224,
+      "subjects": {
+        "computer_network": {
+          "n": 40,
+          "correct": 20,
+          "accuracy": 0.5
+        },
+        "high_school_history": {
+          "n": 40,
+          "correct": 29,
+          "accuracy": 0.725
+        },
+        "high_school_physics": {
+          "n": 40,
+          "correct": 23,
+          "accuracy": 0.575
+        },
+        "marxism": {
+          "n": 40,
+          "correct": 37,
+          "accuracy": 0.925
+        },
+        "operating_system": {
+          "n": 40,
+          "correct": 24,
+          "accuracy": 0.6
+        }
+      }
+    }
+  },
+  "paired": {
+    "M1_vs_B0": {
+      "method": "M1",
+      "control": "B0",
+      "wrong_to_right": 14,
+      "right_to_wrong": 28,
+      "both_correct": 105,
+      "both_wrong": 53
+    },
+    "M1_vs_C1": {
+      "method": "M1",
+      "control": "C1",
+      "wrong_to_right": 23,
+      "right_to_wrong": 25,
+      "both_correct": 96,
+      "both_wrong": 56
+    },
+    "M2_vs_B0": {
+      "method": "M2",
+      "control": "B0",
+      "wrong_to_right": 16,
+      "right_to_wrong": 15,
+      "both_correct": 118,
+      "both_wrong": 51
+    },
+    "M2_vs_C2": {
+      "method": "M2",
+      "control": "C2",
+      "wrong_to_right": 10,
+      "right_to_wrong": 9,
+      "both_correct": 124,
+      "both_wrong": 57
+    },
+    "M3_vs_B0": {
+      "method": "M3",
+      "control": "B0",
+      "wrong_to_right": 3,
+      "right_to_wrong": 0,
+      "both_correct": 133,
+      "both_wrong": 64
+    },
+    "M3_vs_C3": {
+      "method": "M3",
+      "control": "C3",
+      "wrong_to_right": 1,
+      "right_to_wrong": 0,
+      "both_correct": 135,
+      "both_wrong": 64
+    },
+    "M4_vs_B0": {
+      "method": "M4",
+      "control": "B0",
+      "wrong_to_right": 16,
+      "right_to_wrong": 20,
+      "both_correct": 113,
+      "both_wrong": 51
+    },
+    "M4_vs_C4": {
+      "method": "M4",
+      "control": "C4",
+      "wrong_to_right": 13,
+      "right_to_wrong": 17,
+      "both_correct": 116,
+      "both_wrong": 54
+    }
+  },
+  "final_candidate": "M2",
+  "candidate_criterion": "Highest pilot accuracy M1–M4; ties by fewer logical calls, then method number."
+}
