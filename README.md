@@ -67,7 +67,7 @@
 
 ## 三、快速复现与核验指南
 
-### 1. 无需 GPU：3 秒离线核验全部正式实验数据（推荐先跑）
+### 1. 无需 GPU：3 秒离线核验全部正式实验数据
 仓库已包含全部 3,400 条逐题输出记录与数据源校验清单，在任意装有 Python 3.8+ 的电脑上可直接核验数据指纹、答案提取规则、投票逻辑与各成员结果：
 
 ```bash
@@ -79,7 +79,7 @@ python scripts/check_module_a_m1_m2.py
 python scripts/check_module_b_m3_m4.py
 ```
 
-### 2. 环境安装与模型获取（如需亲自重跑大模型推理）
+### 2. 环境安装与模型获取
 
 1. 安装依赖（若使用 NVIDIA GPU，请先按 [PyTorch 官网](https://pytorch.org/) 安装对应 CUDA 版本的 `torch==2.9.1`）：
    ```bash
@@ -138,4 +138,4 @@ $options = @('--batch-size', '16', '--max-new-tokens', '96', '--seed', '20261122
 
 - **数据集**：[ceval/ceval-exam](https://huggingface.co/datasets/ceval/ceval-exam)（固定版本 `617524a00b307ff6f9933702f724131fe12ca7ce`），遵循 `CC BY-NC-SA 4.0` 协议。
 - **模型权重**：[Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B)（版本快照 `15852e8c16360a2fea060d615a32b45270f8a8fc`）。
-- **AI 编程辅助说明**：本项目实验脚本编写、日志核对工具与报告排版过程中使用了 AI 编程助手辅助；全部评测分数、内部激活透视数据、耗时及硬件指标均来自本组实验主机（RTX 5060 Laptop 8 GB）真实运行与独立校验脚本输出。
+- **AI 编程辅助说明**：本项目实验部分脚本编写、日志核对工具与报告排版过程中使用了 AI 编程助手辅助；全部评测分数、内部激活透视数据、耗时及硬件指标均来自本组实验主机（RTX 5060 Laptop 8 GB）真实运行与独立校验脚本输出。
